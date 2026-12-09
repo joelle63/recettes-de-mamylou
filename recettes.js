@@ -1,4 +1,4 @@
-const categories=[["Potages","potages"],["Entrées","entrees"],["Viandes","viandes"],["Poissons","poissons"],["Légumes et accompagnements","legumes"],["Desserts","desserts"]];
+const categories=[["Potages","potages"],["Entrées","entrees"],["Viandes","viandes"],["Poissons","poissons"],["Œufs","oeufs"],["Légumes","legumes"],["Desserts","desserts"],["Jus de fruits","jus-de-fruits"],["Techniques et astuces","techniques-astuces"]];
 const recettes=[
   {
     "id": "poulet-a-la-creme-coco",
@@ -43,11 +43,21 @@ const recettes=[
   {
     "id": "gratin-dauphinois",
     "titre": "Gratin Dauphinois",
-    "categorie": "Légumes et accompagnements",
+    "categorie": "Légumes",
     "sousCategorie": "",
     "date": "décembre 2026",
     "miniature": "images/legumes.png",
     "pdf": "fiches/gratin-dauphinois.pdf",
+    "image": null
+  },
+  {
+    "id": "le-gateau-creusois",
+    "titre": "Le gâteau Creusois",
+    "categorie": "Desserts",
+    "sousCategorie": "",
+    "date": "décembre 2026",
+    "miniature": "images/desserts.png",
+    "pdf": "fiches/le-gateau-creusois.pdf",
     "image": null
   }
 ];
