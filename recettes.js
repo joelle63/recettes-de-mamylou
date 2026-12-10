@@ -59,5 +59,15 @@ const recettes=[
     "miniature": "images/desserts.png",
     "pdf": "fiches/le-gateau-creusois.pdf",
     "image": null
+  },
+  {
+    "id": "poulet-au-curry-patates-douces-et-epinards",
+    "titre": "Poulet au curry, patates douces et épinards",
+    "categorie": "Viandes",
+    "sousCategorie": "volailles",
+    "date": "décembre 2026",
+    "miniature": "images/viandes.png",
+    "pdf": "fiches/poulet-au-curry-patates-douces-et-epinards.pdf",
+    "image": null
   }
 ];
