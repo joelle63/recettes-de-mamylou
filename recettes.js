@@ -64,7 +64,7 @@ const recettes=[
     "id": "poulet-au-curry-patates-douces-et-epinards",
     "titre": "Poulet au curry, patates douces et épinards",
     "categorie": "Viandes",
-    "sousCategorie": "volailles",
+    "sousCategorie": "Volailles",
     "date": "décembre 2026",
     "miniature": "images/viandes.png",
     "pdf": "fiches/poulet-au-curry-patates-douces-et-epinards.pdf",
