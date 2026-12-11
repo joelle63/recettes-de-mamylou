@@ -69,5 +69,15 @@ const recettes=[
     "miniature": "images/viandes.png",
     "pdf": "fiches/poulet-au-curry-patates-douces-et-epinards.pdf",
     "image": null
+  },
+  {
+    "id": "crevettes-poelees-au-beurre-parfume-aux-epices",
+    "titre": "Crevettes poêlées au beurre parfumé aux épices",
+    "categorie": "Poissons",
+    "sousCategorie": "Crustacés",
+    "date": "décembre 2026",
+    "miniature": "images/poissons.png",
+    "pdf": "fiches/crevettes-poelees-au-beurre-parfume-aux-epices.pdf",
+    "image": null
   }
 ];
