@@ -79,5 +79,15 @@ const recettes=[
     "miniature": "images/poissons.png",
     "pdf": "fiches/crevettes-poelees-au-beurre-parfume-aux-epices.pdf",
     "image": null
+  },
+  {
+    "id": "ufs-brouilles-aux-champignons",
+    "titre": "Œufs brouillés aux champignons",
+    "categorie": "Œufs",
+    "sousCategorie": "",
+    "date": "décembre 2026",
+    "miniature": "images/oeufs.png",
+    "pdf": "fiches/ufs-brouilles-aux-champignons.pdf",
+    "image": null
   }
 ];
